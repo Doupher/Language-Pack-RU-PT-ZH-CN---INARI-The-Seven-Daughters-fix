@@ -1,5 +1,8 @@
 # Localization RU - INARI: The Seven Daughters
 
+> This is a fork of [Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters) for zh-Hans localization only. Not an independent project.
+> All original code and assets belong to their respective authors.
+
 <p align="center">
   <img alt="BepInEx 5" src="https://img.shields.io/badge/BepInEx-5.x-blueviolet">
   <img alt="Unity" src="https://img.shields.io/badge/Unity-6000.3-black">
@@ -588,3 +591,7 @@ Durante el desarrollo no se utilizaron otras traducciones de terceros además de
 * Corregida la traducción al ruso (gracias a **blessme**).
 
 </details>
+
+以下内容为打完游戏后的无意识发疯，请不要鸟，谢谢：
+
+✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋✋😭✋੭ ୭尾巴੭ ୭✋😭✋
